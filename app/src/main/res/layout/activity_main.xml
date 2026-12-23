@@ -86,7 +86,7 @@
                 android:layout_alignParentBottom="true"
                 android:layout_marginEnd="15dp"
                 android:layout_marginBottom="15dp"
-                android:text="Version 1.4.0"
+                android:text="Version 1.5.0"
                 android:textColor="#2585B1"
                 android:textSize="16sp"
                 android:textStyle="bold" />
@@ -122,7 +122,7 @@
                 android:layout_above="@+id/textView"
                 android:layout_alignEnd="@+id/textView"
                 android:layout_marginBottom="5dp"
-                android:text="Android 13"
+                android:text="Android 15"
                 android:textColor="#2585B1" />
 
         </RelativeLayout>
